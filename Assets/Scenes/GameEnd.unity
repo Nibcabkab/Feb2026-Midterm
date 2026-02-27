@@ -2135,7 +2135,7 @@ MonoBehaviour:
   audioClips:
   - {fileID: 8300000, guid: 5f8f9385657ff8547aa9811d3bdeffe8, type: 3}
   - {fileID: 8300000, guid: dc4ed2851fabad84ab0b691a0070b5e0, type: 3}
-  - {fileID: 8300000, guid: 1c6ce90701021144abf45d983b0671ac, type: 3}
+  _volume: 0.5
 --- !u!82 &1061073680
 AudioSource:
   m_ObjectHideFlags: 0

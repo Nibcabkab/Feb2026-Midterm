@@ -117,8 +117,6 @@ public class GameManager : MonoBehaviour
     {
         Debug.Log("Begin Intro cutscene!");
         _isInputActive = false;
-
-        IntroCutsceneComplete();
     }
 
     private void RoomOneStart()
