@@ -9,6 +9,7 @@ public class ShootInteractor : Interactor
     [SerializeField] private float _shootVelocity;
     [SerializeField] private Transform _shootPoint;
     [SerializeField] private PlayerMovementBehaviour _movementBehaviour;
+    [SerializeField] private ShootAudioManager _shootAudioManager;
 
     private float _finalShootVelocity;
     public enum Input
@@ -34,6 +35,8 @@ public class ShootInteractor : Interactor
     private void Shoot()
     {
         _finalShootVelocity = _movementBehaviour.GetForwardSpeed() + _shootVelocity;
+
+        _shootAudioManager.PlayHotDogPop(_shootPoint);
 
         PooledObject pooledBullet = _pool.GetPooledObject();
         pooledBullet.gameObject.SetActive(true);
